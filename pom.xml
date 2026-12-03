@@ -31,6 +31,7 @@
         <lombok.version>1.18.48</lombok.version>
         <protoc.version>4.36.2</protoc.version>
         <grpc.version>1.84.1</grpc.version>
+        <springdoc.version>3.0.0</springdoc.version>
     </properties>
 
     <profiles>
@@ -45,27 +46,27 @@
         </profile>
         <profile>
             <id>staging</id>
-<!--            <activation>-->
-<!--                <activeByDefault>true</activeByDefault>-->
-<!--            </activation>-->
+            <!--            <activation>-->
+            <!--                <activeByDefault>true</activeByDefault>-->
+            <!--            </activation>-->
             <properties>
                 <spring.profiles.active>staging</spring.profiles.active>
             </properties>
         </profile>
         <profile>
             <id>test</id>
-<!--            <activation>-->
-<!--                <activeByDefault>true</activeByDefault>-->
-<!--            </activation>-->
+            <!--            <activation>-->
+            <!--                <activeByDefault>true</activeByDefault>-->
+            <!--            </activation>-->
             <properties>
                 <spring.profiles.active>test</spring.profiles.active>
             </properties>
         </profile>
         <profile>
             <id>prod</id>
-<!--            <activation>-->
-<!--                <activeByDefault>true</activeByDefault>-->
-<!--            </activation>-->
+            <!--            <activation>-->
+            <!--                <activeByDefault>true</activeByDefault>-->
+            <!--            </activation>-->
             <properties>
                 <spring.profiles.active>prod</spring.profiles.active>
             </properties>
